@@ -1,0 +1,6 @@
+azhun/scripts/activate
+python.exe app.py
+
+ngrok http 5000
+
+Copy the link and hit in browser.
